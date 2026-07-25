@@ -1,0 +1,15 @@
+npx shadcn@latest init -d                                                                                       
+>> npx shadcn@latest add button card input table tabs badge dialog
+>> npm install mapbox-gl react-map-gl recharts lucide-react
+
+python -m venv .venv   
+
+.venv\Scripts\activate 
+
+
+pip install fastapi "uvicorn[standard]" pandas langchain langchain-groq biopython python-dotenv python-multipart
+
+ uvicorn main:app --reload --port 8000  
+
+ (Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& d:\oceaniq\.venv\Scripts\Activate.ps1)  
+ npm install maplibre-gl  
