@@ -128,3 +128,11 @@
     @apply font-sans;
   }
 }
+body {
+  background: linear-gradient(
+    135deg,
+    #eef8ff,
+    #f8fcff,
+    #ffffff
+  );
+}
